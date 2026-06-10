@@ -1,0 +1,10 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Компиляция Java
+out/
+*.class
+
+# Maven (если появится позже)
+target/
